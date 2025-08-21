@@ -1,0 +1,49 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+lib/
+lib64/
+parts/
+
+# Logs and reports
+*.log
+*.cover
+.coverage
+.cache
+coverage.xml
+nosetests.xml
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# VS Code and PyCharm
+.vscode/
+.idea/
+
+# Ignore all contents of the output folder
+output/*
+
+# Keep the folder itself (add a .gitkeep inside)
+!output/.gitkeep
+
+# Streamlit config
+.streamlit/config.toml
+.streamlit/credentials.toml
+
+# macOS
+.DS_Store
